@@ -440,7 +440,16 @@
     .ncback .tip-text { color: rgba(242,232,213,0.92); font-size: 12.5px; line-height: 1.6; }
     @media (max-width: 860px) { .tips-grid { grid-template-columns: repeat(2, 1fr); gap: 11px; } .ncflip, .ncflip-inner { min-height: 180px; } .ncfront .tip-label { font-size: 13px; } }
     @media (max-width: 520px) { .tips-grid { grid-template-columns: 1fr; } }
-</style>
+
+  /* italic-accent-fix: 2026-07-03 */
+  /* Italic display accents use Times New Roman. Playfair Display italic capitals (Q, J, Z) render poorly. */
+  h1 em, h2 em, h3 em, h4 em, h5 em, h6 em,
+  .section-title em, .nextband h2 em, .w-hero h2 em, .offramp h2,
+  .pull, .letter-quote, .kelsie-note-text, .opt__no {
+    font-family: 'Times New Roman', Georgia, serif;
+    font-style: italic;
+  }
+  </style>
 </head>
 <body>
 

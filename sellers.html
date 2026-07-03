@@ -46,7 +46,16 @@
   .rcard .soon { margin-top:auto; align-self:flex-start; background:#F4F1E8; color:#8A8474; font-size:11px; letter-spacing:0.14em;
     text-transform:uppercase; padding:8px 16px; border-radius:100px; }
   @media (max-width:760px) { .card-grid { grid-template-columns:1fr; } .hero { min-height:48vh; } }
-</style>
+
+  /* italic-accent-fix: 2026-07-03 */
+  /* Italic display accents use Times New Roman. Playfair Display italic capitals (Q, J, Z) render poorly. */
+  h1 em, h2 em, h3 em, h4 em, h5 em, h6 em,
+  .section-title em, .nextband h2 em, .w-hero h2 em, .offramp h2,
+  .pull, .letter-quote, .kelsie-note-text, .opt__no {
+    font-family: 'Times New Roman', Georgia, serif;
+    font-style: italic;
+  }
+  </style>
 </head>
 <body>
   <div class="nav-wrap">

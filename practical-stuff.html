@@ -332,6 +332,15 @@
       font-family: 'Lato', sans-serif; font-size: 13.5px; font-weight: 300;
       color: rgba(242,232,213,0.95); line-height: 1.65; }
     @media (max-width: 640px) { .hero-bar { padding: 12px 18px; } .hero-bar p { font-size: 12.5px; } }
+  
+  /* italic-accent-fix: 2026-07-03 */
+  /* Italic display accents use Times New Roman. Playfair Display italic capitals (Q, J, Z) render poorly. */
+  h1 em, h2 em, h3 em, h4 em, h5 em, h6 em,
+  .section-title em, .nextband h2 em, .w-hero h2 em, .offramp h2,
+  .pull, .letter-quote, .kelsie-note-text, .opt__no {
+    font-family: 'Times New Roman', Georgia, serif;
+    font-style: italic;
+  }
   </style>
 </head>
 <body>

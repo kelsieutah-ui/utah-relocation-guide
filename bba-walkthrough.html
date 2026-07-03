@@ -83,7 +83,16 @@
   .footer-brand { font-family:'Playfair Display',serif; font-size:16px; color:var(--linen); font-weight:400; letter-spacing:2px; }
   .footer-meta { font-size:11px; color:rgba(255,255,255,.32); letter-spacing:0.8px; line-height:1.9; margin-top:8px; }
   .footer-meta a { color:rgba(255,255,255,.5); text-decoration:none; }
-</style>
+
+  /* italic-accent-fix: 2026-07-03 */
+  /* Italic display accents use Times New Roman. Playfair Display italic capitals (Q, J, Z) render poorly. */
+  h1 em, h2 em, h3 em, h4 em, h5 em, h6 em,
+  .section-title em, .nextband h2 em, .w-hero h2 em, .offramp h2,
+  .pull, .letter-quote, .kelsie-note-text, .opt__no {
+    font-family: 'Times New Roman', Georgia, serif;
+    font-style: italic;
+  }
+  </style>
 </head>
 <body>
   <div class="nav-wrap">
