@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/kelsiejimenez/Desktop/utah-relocation-guide-restored status)",
+      "Bash(git -C /Users/kelsiejimenez/Desktop/utah-relocation-guide-restored log --oneline -3)",
+      "Bash(git -C /Users/kelsiejimenez/Desktop/utah-relocation-guide-restored add index.html)",
+      "Bash(git -C /Users/kelsiejimenez/Desktop/utah-relocation-guide-restored commit -m ' *)",
+      "Bash(git *)",
+      "Bash(git -C /Users/kelsiejimenez/Desktop/utah-relocation-guide-restored show origin/main:index.html)",
+      "Read(//tmp/**)",
+      "Bash(grep -iE \"\\\\.\\(jpg|jpeg|png|webp\\)$\")",
+      "Bash(open *)",
+      "Bash(python3 -c \"import osmnx; print\\('osmnx', osmnx.__version__\\)\")",
+      "Bash(pip3 install *)",
+      "Bash(python3 *)",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --version)",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-sandbox --window-size=1500,2000 --screenshot=/tmp/basecamp-screenshots/render.png --virtual-time-budget=8000 \"file:///Users/kelsiejimenez/Desktop/basecamp-under-timp-map.html\")",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-sandbox --virtual-time-budget=15000 --dump-dom \"file:///Users/kelsiejimenez/Desktop/basecamp-under-timp-map.html\")",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-sandbox --window-size=1500,2000 --screenshot=/tmp/basecamp-screenshots/render2.png --virtual-time-budget=15000 \"file:///Users/kelsiejimenez/Desktop/basecamp-under-timp-map.html\")",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-sandbox --window-size=1500,2000 --screenshot=/tmp/basecamp-screenshots/render3.png --virtual-time-budget=15000 \"file:///Users/kelsiejimenez/Desktop/basecamp-under-timp-map.html\")",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-sandbox --window-size=1500,2000 --force-prefers-reduced-motion --screenshot=/tmp/basecamp-screenshots/render_final.png --virtual-time-budget=10000 \"file:///Users/kelsiejimenez/Desktop/basecamp-under-timp-map.html\")",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-sandbox --window-size=1500,2000 --enable-logging=stderr --v=1 --virtual-time-budget=8000 \"file:///Users/kelsiejimenez/Desktop/basecamp-under-timp-map.html\")",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-sandbox --window-size=1500,2000 --force-prefers-reduced-motion --screenshot=/tmp/basecamp-screenshots/render4.png --virtual-time-budget=8000 \"file:///Users/kelsiejimenez/Desktop/basecamp-under-timp-map.html\")",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-sandbox --window-size=1800,1400 --hide-scrollbars --force-prefers-reduced-motion --screenshot=/tmp/basecamp-screenshots/render_hi.png --virtual-time-budget=8000 \"file:///Users/kelsiejimenez/Desktop/basecamp-under-timp-map.html\")",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-sandbox --window-size=1500,1100 --force-device-scale-factor=2 --hide-scrollbars --force-prefers-reduced-motion --screenshot=/tmp/basecamp-screenshots/render_2x.png --virtual-time-budget=8000 \"file:///Users/kelsiejimenez/Desktop/basecamp-under-timp-map.html\")",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-sandbox --window-size=1500,1500 --force-device-scale-factor=2 --hide-scrollbars --screenshot=/tmp/basecamp-screenshots/render_animated.png --virtual-time-budget=15000 \"file:///Users/kelsiejimenez/Desktop/basecamp-under-timp-map.html\")",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-sandbox --window-size=1500,1100 --force-device-scale-factor=2 --hide-scrollbars --force-prefers-reduced-motion --screenshot=/tmp/basecamp-screenshots/render_refined.png --virtual-time-budget=10000 \"file:///Users/kelsiejimenez/Desktop/basecamp-under-timp-map.html\")",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-sandbox --window-size=1600,1180 --force-device-scale-factor=2 --hide-scrollbars --force-prefers-reduced-motion --screenshot=/tmp/basecamp-screenshots/render_refined_hi.png --virtual-time-budget=10000 \"file:///Users/kelsiejimenez/Desktop/basecamp-under-timp-map.html\")",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-sandbox --window-size=1600,1180 --force-device-scale-factor=2 --hide-scrollbars --force-prefers-reduced-motion --screenshot=/tmp/basecamp-screenshots/render_layers_default.png --virtual-time-budget=10000 \"file:///Users/kelsiejimenez/Desktop/basecamp-under-timp-map.html\")",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-sandbox --window-size=1600,1180 --force-device-scale-factor=2 --hide-scrollbars --force-prefers-reduced-motion --screenshot=/tmp/basecamp-screenshots/render_all_layers.png --virtual-time-budget=10000 \"file:///tmp/basecamp_all_on.html\")",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-sandbox --window-size=1600,1180 --force-device-scale-factor=2 --hide-scrollbars --force-prefers-reduced-motion --screenshot=/tmp/basecamp-screenshots/render_qa1.png --virtual-time-budget=10000 \"file:///Users/kelsiejimenez/Desktop/basecamp-under-timp-map.html\")",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-sandbox --window-size=1600,1180 --force-device-scale-factor=2 --hide-scrollbars --force-prefers-reduced-motion --screenshot=/tmp/basecamp-screenshots/render_qa2.png --virtual-time-budget=10000 \"file:///tmp/basecamp_all_on.html\")",
+      "Bash(\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --no-sandbox --window-size=1600,1180 --force-device-scale-factor=2 --hide-scrollbars --force-prefers-reduced-motion --screenshot=/tmp/basecamp-screenshots/render_arc.png --virtual-time-budget=10000 \"file:///Users/kelsiejimenez/Desktop/basecamp-under-timp-map.html\")",
+      "Bash(command -v gh)",
+      "Read(//opt/homebrew/bin/**)"
+    ]
+  }
+}
