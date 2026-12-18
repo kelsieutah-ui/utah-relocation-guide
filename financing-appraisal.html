@@ -98,6 +98,15 @@ document.addEventListener('submit',function(e){if(window.gtag){gtag('event','gen
   .deadline-body{font-size:14px;color:var(--mid);font-weight:300;line-height:1.8}
   .deadline-body strong{color:var(--dark);font-weight:500}
 
+  /* LENDER CARD */
+  .lender-card{background:var(--white);border:1px solid var(--linen);border-left:4px solid var(--sage);padding:28px 32px;margin:20px 0}
+  .lender-name{font-family:'Playfair Display',serif;font-size:22px;color:var(--dark);font-weight:400;margin-bottom:2px}
+  .lender-co{font-family:var(--util);font-size:13px;color:var(--light);letter-spacing:.5px;margin-bottom:14px}
+  .lender-contact{font-family:var(--util);display:flex;flex-wrap:wrap;gap:8px 24px;font-size:14px;margin-bottom:18px}
+  .lender-contact a{color:var(--green);text-decoration:none;font-weight:500}
+  .lender-apply{font-family:var(--util);display:inline-block;background:var(--green);color:var(--cream);font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:12px 22px;text-decoration:none;font-weight:500;margin-bottom:16px}
+  .lender-note{font-family:var(--util);font-size:14px;color:var(--mid);font-weight:300;line-height:1.7}
+  .guide-link{color:var(--green);font-weight:500}
   /* ALERTS */
   .alert{padding:20px 24px;margin:20px 0;font-size:14px;line-height:1.75;font-weight:300}
   .alert-warm{background:var(--warm);border-left:3px solid var(--taupe);color:var(--mid)}
@@ -188,7 +197,7 @@ document.addEventListener('submit',function(e){if(window.gtag){gtag('event','gen
 
 <div class="top-bar">
   <div class="top-bar-name">Kelsie Jimenez · The Perry Group · Real Broker LLC</div>
-  <div class="top-bar-contact">801.420.2284 · kelsie.utah@gmail.com</div>
+  <div class="top-bar-contact">801.420.2284 · kelsie.jimenez@theperry.group</div>
 </div>
 
 <div class="hero">
@@ -208,6 +217,10 @@ document.addEventListener('submit',function(e){if(window.gtag){gtag('event','gen
 
 <div class="main">
 
+  <div class="alert alert-sage" style="margin-top:0;margin-bottom:48px">
+    This guide goes deeper on <strong>Stage 05, Get Fully Pre-Approved</strong> and <strong>Stage 11, The Appraisal</strong> of your home buying guide. <a class="guide-link" href="https://clients.kelsiejimenez.com/buyer.html#pre-approval">Back to your home buying guide &rarr;</a>
+  </div>
+
   <!-- DEADLINE -->
   <div class="section">
     <div class="section-eyebrow">Know This First</div>
@@ -226,6 +239,24 @@ document.addEventListener('submit',function(e){if(window.gtag){gtag('event','gen
 
     <div class="alert alert-sage">
       Your Financing & Appraisal Deadline is listed in your contract dates. If you're unsure what yours is, <strong>text Kelsie right now</strong>, this date is too important to guess.
+    </div>
+  </div>
+
+  <!-- RECOMMENDED LENDER -->
+  <div class="section">
+    <div class="section-eyebrow">Your Lender</div>
+    <div class="section-title">Kelsie's Recommended <em>Lender</em></div>
+    <div class="section-body">There's a difference between pre-qualified and pre-approved. You want to be <strong>fully pre-approved</strong> before you start shopping, it makes your offers stronger and prevents surprises later. Get the full approval letter, not just a soft estimate.</div>
+
+    <div class="lender-card">
+      <div class="lender-name">Alli Bills</div>
+      <div class="lender-co">Intercap Lending, NMLS# 305235</div>
+      <div class="lender-contact">
+        <a href="tel:8013613740">801-361-3740</a>
+        <a href="mailto:alli@intercaplending.com">alli@intercaplending.com</a>
+      </div>
+      <a class="lender-apply" href="https://myloan.intercaplending.com/homehub/signup/alli@intercaplending.com?from_mobile_share=true" target="_blank" rel="noopener">Start your application with Alli</a>
+      <div class="lender-note">Kelsie recommends Alli but encourages you to loan shop. Getting multiple quotes is always a smart move. Once you're pre-approved, <strong>text Kelsie your lender's name and estimated close timeline.</strong></div>
     </div>
   </div>
 
@@ -268,7 +299,7 @@ document.addEventListener('submit',function(e){if(window.gtag){gtag('event','gen
         <div class="step-num final">5</div>
         <div class="step-body">
           <strong>Clear to Close (CTC) </strong>
-          <p>The finish line for your financing. Your loan is fully approved and you're cleared to schedule settlement.</p>
+          <p>The finish line for your financing. Your income, assets, credit, and the property have all been verified and the underwriter has signed off. Title then prepares your final closing disclosure, compare it to your loan estimate and flag anything that looks different.</p>
           <span class="step-badge">This is what we're working toward</span>
         </div>
       </div>
@@ -281,6 +312,10 @@ document.addEventListener('submit',function(e){if(window.gtag){gtag('event','gen
     <div class="section-title">What Is the <em>Appraisal?</em></div>
     <div class="section-body">The appraisal is an independent assessment of the property's market value, ordered by your lender, not by you or me. Your lender will only lend based on the appraised value, not the purchase price. Here's what can happen:</div>
 
+    <div class="alert alert-sage">
+      <strong>You don't need to be there.</strong> The seller or listing agent will coordinate access for the appraiser. Appraisals typically take <strong>1 to 2 weeks</strong> to complete, and your lender will notify you when it's in. Once it's ordered, text Kelsie the date so we can watch for the result together.
+    </div>
+
     <div class="outcome-grid">
       <div class="outcome-card">
         <div class="outcome-icon"></div>
@@ -290,12 +325,12 @@ document.addEventListener('submit',function(e){if(window.gtag){gtag('event','gen
       <div class="outcome-card">
         <div class="outcome-icon"></div>
         <div class="outcome-title">Appraisal Comes In Low</div>
-        <div class="outcome-body">Your lender will only lend on the appraised amount. You'll need to <strong>negotiate a price reduction</strong>, pay the difference out of pocket, or cancel within the appraisal deadline. We'll work through this together if it happens.</div>
+        <div class="outcome-body">Your lender will only lend on the appraised amount. Your options may include <strong>negotiating with the seller</strong>, making up the difference, or in some cases canceling the contract before your Financing &amp; Appraisal Deadline, depending on your REPC terms. We'll work through this together if it happens.</div>
       </div>
     </div>
 
     <div class="alert alert-warm">
-      A low appraisal isn't the end of the world, it's a negotiation opportunity. If this happens, call Kelsie immediately. We have options.
+      A low appraisal isn't the end of the world, it's a negotiation opportunity. If this happens, text Kelsie right away. We have options.
     </div>
   </div>
 
@@ -399,6 +434,22 @@ document.addEventListener('submit',function(e){if(window.gtag){gtag('event','gen
         <div>
           <div class="check-text">No large transfers between bank accounts without lender approval</div>
         </div>
+      </div>
+    </div>
+
+    <div class="checklist-group">
+      <div class="checklist-group-label">Keep Kelsie in the Loop</div>
+      <div class="check-item" onclick="toggleCheck(this)">
+        <div class="check-box"></div>
+        <div><div class="check-text">Text Kelsie your lender's name and estimated close timeline</div></div>
+      </div>
+      <div class="check-item" onclick="toggleCheck(this)">
+        <div class="check-box"></div>
+        <div><div class="check-text">Text Kelsie the date your appraisal is ordered</div></div>
+      </div>
+      <div class="check-item" onclick="toggleCheck(this)">
+        <div class="check-box"></div>
+        <div><div class="check-text">Compare your closing disclosure to your loan estimate</div></div>
       </div>
     </div>
 
