@@ -84,15 +84,16 @@ a{color:var(--forest);}
 .textme p{font-family:var(--serif);font-style:italic;font-size:1.5rem;line-height:1.3;color:var(--forest);max-width:30ch;}
 .pill{display:inline-flex;align-items:center;font:500 .9rem var(--sans);text-decoration:none;border-radius:99px;padding:14px 26px;background:var(--forest);color:var(--paper);}
 .pill:hover{background:var(--deep);}
-.more{background:var(--paper-2);border-top:1px solid var(--line);padding:48px var(--edge);}
-.more>div,.more h2,.more ul{max-width:920px;margin-left:auto;margin-right:auto;}
+.more{background:var(--paper-2);border-top:1px solid var(--line);padding:48px 0;}
+.more>div{max-width:920px;margin:0 auto;padding:0 var(--edge);}
 .more h2{font-family:var(--serif);font-weight:400;font-size:2rem;color:var(--forest);margin-bottom:14px;}
 .more ul{list-style:none;}
 .more li{border-top:1px solid var(--line);}
 .more li a{display:block;padding:10px 0;text-decoration:none;color:var(--ink);font-family:var(--serif);font-size:1.3rem;}
 .more li a:hover{color:var(--forest);}
-.legal{background:var(--paper-2);padding:0 var(--edge) 40px;font-size:.78rem;color:var(--soft);}
-.legal div{max-width:920px;margin:0 auto;border-top:1px solid var(--line);padding-top:20px;}
+.legal{background:var(--paper-2);padding:0 0 40px;font-size:.78rem;color:var(--soft);}
+.legal>div{max-width:920px;margin:0 auto;padding:0 var(--edge);}
+.legal-in{border-top:1px solid var(--line);padding-top:20px;}
 @media (max-width:760px){.offers,.frow{grid-template-columns:minmax(0,1fr);}.brand small{display:none;}.top nav{gap:16px;}.top nav a{font-size:.8rem;}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
 </style>
@@ -186,7 +187,7 @@ a{color:var(--forest);}
 <script>
   const $ = id => document.getElementById(id);
   const V = id => Math.max(0, parseFloat($(id).value) || 0);
-  const fmt = n => '$' + Math.round(n).toLocaleString();
+  const fmt = n => '$' + (Math.round(n) || 0).toLocaleString();
 
   function costsFor(price, conc, repairs) {
     const comm = price * (V('commL') + V('commB')) / 100;
@@ -247,7 +248,7 @@ a{color:var(--forest);}
 </script>
 
 <!-- GUIDE NETWORK CROSS-LINKS -->
-<nav class="guide-network-nav" aria-label="More guides from Kelsie" class="more">
+<nav class="guide-network-nav more" aria-label="More guides from Kelsie">
   <div>
     <h2>More guides from Kelsie</h2>
     <ul>
@@ -261,6 +262,6 @@ a{color:var(--forest);}
     </ul>
   </div>
 </nav>
-<div class="legal"><div>Kelsie Jimenez &middot; The Perry Group | Real Broker LLC &middot; License #11407496-SA00</div></div>
+<div class="legal"><div><div class="legal-in">Kelsie Jimenez &middot; The Perry Group | Real Broker LLC &middot; License #11407496-SA00</div></div></div>
 </body>
 </html>
